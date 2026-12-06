@@ -24,12 +24,6 @@
     "uniques": 1
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/actions/workflows/LaTeX_Action.yml",
-    "title": "/actions/workflows/LaTeX_Action.yml",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/blob/main/CITATION.cff",
     "title": "/blob/main/CITATION.cff",
     "count": 1,
@@ -38,6 +32,12 @@
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/blob/main/CONTRIBUTING.md",
     "title": "/blob/main/CONTRIBUTING.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
     "count": 1,
     "uniques": 1
   },
