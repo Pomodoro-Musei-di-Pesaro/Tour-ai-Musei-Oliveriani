@@ -24,12 +24,6 @@
     "uniques": 1
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/blob/main/CITATION.cff",
-    "title": "/blob/main/CITATION.cff",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/blob/main/CONTRIBUTING.md",
     "title": "/blob/main/CONTRIBUTING.md",
     "count": 1,
@@ -56,6 +50,12 @@
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/milestones",
     "title": "/milestones",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/pulls",
+    "title": "/pulls",
     "count": 1,
     "uniques": 1
   }
