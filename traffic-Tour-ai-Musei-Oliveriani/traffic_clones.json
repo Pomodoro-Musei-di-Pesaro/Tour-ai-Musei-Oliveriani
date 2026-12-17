@@ -6103,14 +6103,14 @@
       "uniques": 4
     },
     {
-      "timestamp": "2026-12-02T00:00:00Z",
-      "count": 7,
-      "uniques": 5
-    },
-    {
       "timestamp": "2026-12-03T00:00:00Z",
       "count": 31,
       "uniques": 17
+    },
+    {
+      "timestamp": "2026-12-02T00:00:00Z",
+      "count": 7,
+      "uniques": 5
     },
     {
       "timestamp": "2026-12-04T00:00:00Z",
