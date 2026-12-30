@@ -8,8 +8,14 @@
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/blob/main/CITATION.cff",
     "title": "/blob/main/CITATION.cff",
-    "count": 2,
-    "uniques": 2
+    "count": 3,
+    "uniques": 3
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/blob/main/CONTRIBUTING.md",
+    "title": "/blob/main/CONTRIBUTING.md",
+    "count": 1,
+    "uniques": 1
   },
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/blob/main/SUPPORT.md",
@@ -18,8 +24,8 @@
     "uniques": 1
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/issues",
-    "title": "/issues",
+    "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/issues/1",
+    "title": "/issues/1",
     "count": 1,
     "uniques": 1
   },
@@ -32,6 +38,12 @@
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/issues/3",
     "title": "/issues/3",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Tour-ai-Musei-Oliveriani/labels/enhancement",
+    "title": "/labels/enhancement",
     "count": 1,
     "uniques": 1
   }
